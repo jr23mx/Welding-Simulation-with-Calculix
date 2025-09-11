@@ -1,7 +1,7 @@
 # Welding Simulation with CalculiX
 
-## Overview
-This project aims to simulate welding processes using the open-source finite element software, CalculiX.
+## Descripción general
+Este proyecto tiene como objetivo simular procesos de soldadura utilizando el software de elementos finitos de código abierto, CalculiX.
 
 ## Previous & related works published
 
